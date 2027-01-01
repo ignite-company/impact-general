@@ -71,7 +71,9 @@ const locationMap=()=>'<section class="section location-map" aria-labelledby="lo
 const css=fs.readFileSync('style.css','utf8')+`
 /* Responsive homepage background video */
 .hero-image #hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;pointer-events:none;transition:opacity .2s ease}
-.hero-image #hero-video.is-playing{opacity:1}.hero-image:after{z-index:1}
+.hero-image #hero-video.is-playing{opacity:1}.hero-image:after{z-index:1;background:linear-gradient(90deg,rgba(255,255,255,.83) 0%,rgba(255,255,255,.76) 25%,rgba(255,255,255,.50) 46%,rgba(255,255,255,.13) 68%,rgba(255,255,255,.02) 100%)}
+@media(max-width:620px){.hero-image:after{background:linear-gradient(180deg,rgba(255,255,255,.13) 0%,rgba(255,255,255,.38) 13%,rgba(255,255,255,.74) 27%,rgba(255,255,255,.76) 52%,rgba(255,255,255,.67) 72%,rgba(255,255,255,.28) 86%,rgba(255,255,255,.09) 100%)}}
+.hero .hero-copy p{text-shadow:0 1px 3px rgba(255,255,255,.7)}
 .hero-video-toggle{position:absolute;right:clamp(18px,4vw,55px);bottom:82px;z-index:3;width:44px;height:44px;display:grid;place-items:center;background:#16191bd9;border:1px solid #ffffffb3;color:#fff;border-radius:50%;font:700 14px/1 Arial,sans-serif;box-shadow:0 2px 10px #0003}.hero-video-toggle[hidden]{display:none}.hero-video-toggle:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 @media(max-width:620px){.hero-video-toggle{bottom:50px;right:16px;width:40px;height:40px}.hero-image #hero-video{object-position:center center}}
 @media(prefers-reduced-motion:reduce){.hero-image #hero-video{transition:none}}
